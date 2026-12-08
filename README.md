@@ -5,6 +5,7 @@
 [![reward](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/fridybudi/knapsack-blitz/reward.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
 
 Entry for the make.fun bounty u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313.
+The entrypoint runs an exact knapsack solver.
 
 ## Run it
 
